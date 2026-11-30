@@ -1,0 +1,10 @@
+# Versions used to produce the committed results (Python 3.14).
+# Google Colab's pre-installed versions also work; numbers may differ in the 4th decimal.
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.9.1
+scipy==1.18.0
+matplotlib==3.11.2
+joblib==1.6.0
+kagglehub==1.0.3      # only needed if data/raw/ is missing
+jupyter
