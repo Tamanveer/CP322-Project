@@ -1,0 +1,4 @@
+model,best hyperparameters
+Logistic regression (tuned),"{'C': np.float64(0.03162277660168379), 'l1_ratio': 1.0}"
+Random forest (tuned),"{'n_estimators': 500, 'min_samples_leaf': 200, 'max_features': 0.5, 'max_depth': 6}"
+Gradient boosting (tuned),"{'min_samples_leaf': 50, 'max_iter': 200, 'max_depth': 3, 'learning_rate': 0.02, 'l2_regularization': 10.0}"

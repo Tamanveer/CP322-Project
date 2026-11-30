@@ -1,0 +1,5 @@
+model A,model B,acc diff (A-B),acc 95% CI,log loss diff (A-B),log loss 95% CI,only A right,only B right,McNemar p
+Logistic regression (tuned),Elo only,0.0071212775140268025,"[+0.0004, +0.0142]",-0.01372445877169648,"[-0.0173, -0.0102]",140,107,0.04152166505216834
+Logistic regression (tuned),Logistic regression (all features),-0.001078981441519189,"[-0.0045, +0.0026]",-0.0014113820246989262,"[-0.0023, -0.0005]",32,37,0.6304564917867981
+Logistic regression (tuned),Random forest (tuned),0.0030211480362537513,"[-0.0026, +0.0088]",-0.0015689742899608339,"[-0.0035, +0.0002]",100,86,0.34050691922918463
+Logistic regression (tuned),Gradient boosting (tuned),0.005610703495899871,"[+0.0000, +0.0108]",-0.00033394103467743186,"[-0.0022, +0.0014]",106,80,0.06650043529883926
