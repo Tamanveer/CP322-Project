@@ -1,3 +1,4 @@
+# AI use: written with generative AI assistance (Claude).
 """Demo: predict NBA home-team wins with the final saved model.
 
 Run `nba_home_win_prediction.ipynb` once first. It creates the two files this script needs:
